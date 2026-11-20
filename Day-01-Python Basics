@@ -1,0 +1,21 @@
+
+# Day 01 - Basic Sales Analysis
+
+sales = [
+    {"product": "Laptop", "price": 50000, "quantity": 2},
+    {"product": "Mouse", "price": 500, "quantity": 5},
+    {"product": "Keyboard", "price": 1500, "quantity": 3},
+    {"product": "Monitor", "price": 12000, "quantity": 2}
+]
+
+total_revenue = 0
+
+for item in sales:
+    revenue = item["price"] * item["quantity"]
+    total_revenue = total_revenue + revenue
+
+total_products = len(sales)
+
+print("===== SALES REPORT =====")
+print("Total Products:", total_products)
+print("Total Revenue:", total_revenue)
