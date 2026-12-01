@@ -1,0 +1,23 @@
+
+# Day 2: Sales Revenue Calculator
+
+product_name = "Laptop"
+price = 60000
+quantity = 3
+discount_rate = 0.10
+is_available = True
+
+# Calculate total revenue
+total_revenue = price * quantity
+
+# Calculate discount
+discount_amount = total_revenue * discount_rate
+
+# Calculate final revenue
+final_revenue = total_revenue - discount_amount
+
+# Display the results
+print("Product:", product_name)
+print("Total Revenue:", total_revenue)
+print("Discount Amount:", discount_amount)
+print("Final Revenue:", final_revenue)
