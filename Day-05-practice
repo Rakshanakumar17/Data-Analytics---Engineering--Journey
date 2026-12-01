@@ -1,0 +1,4 @@
+monthly_salary = 15000
+Bonus = 2000
+total_salary = monthly_salary + Bonus
+print("TOTAL_SALARY is:",total_salary)
