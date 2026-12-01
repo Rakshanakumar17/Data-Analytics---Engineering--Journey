@@ -1,0 +1,4 @@
+customer = 4 
+notebook = 25
+Total_Bill = customer * notebook
+print("Total_bill is :",Total_Bill)
