@@ -1,0 +1,4 @@
+units = 150
+cost_per_unit = 5
+total_electricity_bill = units * cost_per_unit
+print("TOTAL is:",total_electricity_bill)

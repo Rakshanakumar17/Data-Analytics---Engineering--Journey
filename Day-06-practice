@@ -1,0 +1,6 @@
+maths = 80
+science = 90
+english = 70
+count = 3
+Average = (maths + science + english)/ count
+print("Average is :",Average)
