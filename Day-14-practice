@@ -1,0 +1,9 @@
+a = 18
+b = 7
+c = 12
+if a < b and a < c:
+ print("Smallest Number is:",a)
+elif b < a and b < c:
+    print("Smallest Number is:",b)
+else:
+    print("Smallest Number is:",c)

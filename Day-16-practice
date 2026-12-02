@@ -1,0 +1,5 @@
+Number = 24
+if Number % 3 == 0 and Number % 4 == 0:
+    print("divisible")
+else:
+    print("Not divisible")

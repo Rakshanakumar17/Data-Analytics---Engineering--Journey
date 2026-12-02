@@ -1,0 +1,5 @@
+Number = 35
+if Number >= 1 and Number <= 35:
+    print("number is within range")
+else:
+    print("number is not in range")

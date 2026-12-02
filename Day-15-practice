@@ -1,0 +1,9 @@
+Number = -8
+
+if Number > 0:
+    print("positive number")
+elif Number < 0:
+    print("Negative number")
+else:
+    print("Zero")
+    
