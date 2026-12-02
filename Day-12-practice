@@ -1,0 +1,9 @@
+Mark = 85
+
+if Mark > 90:
+ print("Grade A")
+elif Mark > 70:
+    print("Grade B")
+else:
+    print("Grade c")
+     
