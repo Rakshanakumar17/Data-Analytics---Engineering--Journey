@@ -1,0 +1,14 @@
+purchase = 6000
+if purchase >= 10000:
+    discount = purchase * 25 / 100
+elif purchase >= 5000:
+    discount = purchase * 15 / 100
+else:
+    discount = purchase * 5 / 100
+    
+Final_amount = purchase - discount
+
+print("purchase_Amount:",purchase)
+print("Discount:",discount)
+print("Final_amount:",Final_amount)
+    
