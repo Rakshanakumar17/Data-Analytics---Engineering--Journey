@@ -1,0 +1,9 @@
+employee_name = "Karthik"
+employee_id = 1025
+monthly_salary = 35000.50
+is_true = True
+
+print("Employee_name:",employee_name)
+print("Employee_id:",employee_id)
+print("Monthly_salary:",monthly_salary)
+print("is_active:",is_true)
