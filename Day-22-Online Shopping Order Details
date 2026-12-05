@@ -1,0 +1,9 @@
+customer_name = "Priya"
+product_name = "Mobile"
+quantity = 3
+price = 15000
+
+print("Customer Name:",customer_name)
+print("Product Name:",product_name)
+print("Quantity:",quantity)
+print("Price",price)
